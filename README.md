@@ -1,6 +1,6 @@
 # IITFRO_MODEL
 
-## Using Transshipment and Integer Models to develop a new model called IITFRO_Model
+## Using Transshipment Model and Integer Programming to develop a new model called IITFRO_Model
 
 ### This study applied integer programming and the transshipment model to route optimisation and cost minimisation at Benue Links Nigeria Limited, a state-owned intercity passenger transport company in Makurdi, Benue State. 
 
